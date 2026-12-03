@@ -1,0 +1,14 @@
+# Uncredited photographs and reference images: keep out of this public repo until credited
+*.jpg
+*.jpeg
+*.png
+resemblance/img/
+resemblance-extended/img/
+
+# Large 3D site models
+*.3dm
+*.3dmbak
+*.fbx
+
+# Separate repository (Emdot-code/impression-shadow-maze)
+impression-shadow-maze/
