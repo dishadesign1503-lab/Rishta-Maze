@@ -14,6 +14,8 @@ Group project for *Pandaemonium: Daemons for Weimar* (Bauhaus-Universität Weima
 
 Every page is one HTML file that loads three.js from a CDN. To view one, open its `index.html` in a browser.
 
-## Images not included
+## Also in this repository
 
-The presentation photos and reference images (`resemblance/img/`, the reference `.jpg` files) are not in this repository because their photographers are not yet credited. The explainer pages show empty image boxes until those images are added back with credits. The 3D site models (`.3dm`, `.fbx`) are also excluded because of their size.
+- `resemblance/img/` and the reference `.jpg` files: presentation and reference images (photographers still to be credited)
+- `SITE MODEL.3dm`, `Theaterbrunnen_Weimar_SiteModel.*`: 3D site models of the Theaterbrunnen
+- `impression-shadow-maze/`: linked as a submodule (Emdot-code/impression-shadow-maze)
